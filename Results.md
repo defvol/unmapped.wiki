@@ -1,13 +1,15 @@
 
-https://b.tiles.mapbox.com/v4/mapbox.satellite/16/11815/26667@2x.png?access_token=pk.eyJ1IjoibWFwYm94IiwiYSI6IlpIdEpjOHcifQ.Cldl4wq_T5KOgxhLvbjE-w
+| Tile  | Prediction           |
+| ------- | ---------------- |
+| [16/11815/26667](https://b.tiles.mapbox.com/v4/mapbox.satellite/16/11815/26667@2x.png?access_token=pk.eyJ1IjoibWFwYm94IiwiYSI6IlpIdEpjOHcifQ.Cldl4wq_T5KOgxhLvbjE-w)  | noway (1): 0.75453 highway (0): 0.24547
+ |
+| 
+[16/11819/26667](https://b.tiles.mapbox.com/v4/mapbox.satellite/16/11819/26667@2x.png?access_token=pk.eyJ1IjoibWFwYm94IiwiYSI6IlpIdEpjOHcifQ.Cldl4wq_T5KOgxhLvbjE-w) | highway (0): 0.968461 noway (1): 0.0315395
+ |
 
-noway (1): 0.75453
-highway (0): 0.24547
 
-https://b.tiles.mapbox.com/v4/mapbox.satellite/16/11819/26667@2x.png?access_token=pk.eyJ1IjoibWFwYm94IiwiYSI6IlpIdEpjOHcifQ.Cldl4wq_T5KOgxhLvbjE-w
 
-highway (0): 0.968461
-noway (1): 0.0315395
+
 
 https://b.tiles.mapbox.com/v4/mapbox.satellite/16/11820/26685@2x.png?access_token=pk.eyJ1IjoibWFwYm94IiwiYSI6IlpIdEpjOHcifQ.Cldl4wq_T5KOgxhLvbjE-w
 
