@@ -1,5 +1,5 @@
 
-Trained on 500 iterations (2016/12/31)
+Inception v3 model retrained on 500 iterations (2016/12/31)
 
 | Tile  | No way         | Highway           |
 | ----- | -------------- | ---------------- |
