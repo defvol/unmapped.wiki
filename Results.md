@@ -5,9 +5,4 @@
 | [16/11819/26667](https://b.tiles.mapbox.com/v4/mapbox.satellite/16/11819/26667@2x.png?access_token=pk.eyJ1IjoibWFwYm94IiwiYSI6IlpIdEpjOHcifQ.Cldl4wq_T5KOgxhLvbjE-w) | 0.0315395 | 0.968461 |
 | [16/11820/26685](https://b.tiles.mapbox.com/v4/mapbox.satellite/16/11820/26685@2x.png?access_token=pk.eyJ1IjoibWFwYm94IiwiYSI6IlpIdEpjOHcifQ.Cldl4wq_T5KOgxhLvbjE-w) | 0.109013 | 0.890988 |
 | [16/11818/26685](https://b.tiles.mapbox.com/v4/mapbox.satellite/16/11818/26685@2x.png?access_token=pk.eyJ1IjoibWFwYm94IiwiYSI6IlpIdEpjOHcifQ.Cldl4wq_T5KOgxhLvbjE-w) | 0.633204 | 0.366796 |
-
-
-https://b.tiles.mapbox.com/v4/mapbox.satellite/16/11856/26822@2x.png?access_token=pk.eyJ1IjoibWFwYm94IiwiYSI6IlpIdEpjOHcifQ.Cldl4wq_T5KOgxhLvbjE-w
-
-I tensorflow/examples/label_image/main.cc:205] highway (0): 0.907585
-I tensorflow/examples/label_image/main.cc:205] noway (1): 0.0924149
+| [16/11856/26822](https://b.tiles.mapbox.com/v4/mapbox.satellite/16/11856/26822@2x.png?access_token=pk.eyJ1IjoibWFwYm94IiwiYSI6IlpIdEpjOHcifQ.Cldl4wq_T5KOgxhLvbjE-w) | 0.0924149 | 0.907585 |
