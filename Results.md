@@ -1,4 +1,6 @@
 
+Trained on 500 iterations (2016/12/31)
+
 | Tile  | No way         | Highway           |
 | ----- | -------------- | ---------------- |
 | [16/11815/26667](https://b.tiles.mapbox.com/v4/mapbox.satellite/16/11815/26667@2x.png?access_token=pk.eyJ1IjoibWFwYm94IiwiYSI6IlpIdEpjOHcifQ.Cldl4wq_T5KOgxhLvbjE-w)  | 0.75453 | 0.24547 |
