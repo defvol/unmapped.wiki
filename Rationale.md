@@ -8,7 +8,7 @@ _TL;DR well-trained machines can do a remarkable job at scanning our world image
 
 In recent months, Machine Learning has caught the attention of the [OSM](https://www.developmentseed.org/blog/2016/08/17/sotm-skynet/) and [HOT](https://lists.openstreetmap.org/pipermail/hot/2016-December/012842.html) communities as a potential tool for increasing map coverage.
 
-Our good friends at [Devseed](https://github.com/developmentseed/skynet-train) and several others (e.g. [trailbehind/DeepOSM](https://github.com/trailbehind/DeepOSM) and [OSM-HOT-ConvNet](https://github.com/larsroemheld/OSM-HOT-ConvNet)) have been tackling the problem of feature detection, to find buildings, detect road geometries, and reconstruct the topology of the map; others like the impressive
+Projects like [Devseed](https://github.com/developmentseed/skynet-train), (e.g. [trailbehind/DeepOSM](https://github.com/trailbehind/DeepOSM) and [OSM-HOT-ConvNet](https://github.com/larsroemheld/OSM-HOT-ConvNet)) have been tackling the problem of feature detection, to find buildings, detect road geometries, and reconstruct the topology of the map; others like the impressive
 [terrapattern](https://www.theatlantic.com/technology/archive/2016/05/the-promise-of-terrapattern-the-visual-search-engine-for-satellite-imagery/484610/) project are attempting to tag the world.
 
 The results are amazing.
