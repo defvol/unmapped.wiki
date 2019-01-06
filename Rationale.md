@@ -1,3 +1,4 @@
+
 # Training machines to find unmapped roads
 
 _TL;DR A demo tool that scans satellite to flag unmapped locations._
@@ -19,7 +20,7 @@ I started playing with the idea of building a scanner that could search through 
 
 My idea wasn't building complex feature detection like the previous examples, but put together a practical user interface to automatically flag unmapped places. In other words, predicting whether a cat is in the image, instead of detecting the shape or the position of the cat.
 
-![scanner-idea](https://gist.githubusercontent.com/rodowi/f21c5594f5eae971fbfc3a27263aa261/raw/df93a607bf551e01af418197939422f125764a14/scanner-1.gif)
+![scanner-idea](https://gist.githubusercontent.com/defvol/f21c5594f5eae971fbfc3a27263aa261/raw/df93a607bf551e01af418197939422f125764a14/scanner-1.gif)
 
 _Planning to scan roads in Ensenada, Mexico_
 
@@ -56,10 +57,10 @@ To build a proof-of-concept over the winter break I needed a couple of things:
 
 **Training set: collecting data**
 
-With [OSM QA tiles](https://osmlab.github.io/osm-qa-tiles/) and [tile-reduce](https://github.com/mapbox/tile-reduce) it is straightforward to extract locations where we have roads in OSM, i.e. `if (feature.properties.highway)`. Once you find a road in a tile, you fetch that z/x/y tile from the mapbox-satellite API to get a labeled image for roads. After a couple of minutes running [this script](https://github.com/rodowi/unmapped/blob/master/lib/has-highway.js) I collected a thousand z16 images for the first class.
+With [OSM QA tiles](https://osmlab.github.io/osm-qa-tiles/) and [tile-reduce](https://github.com/mapbox/tile-reduce) it is straightforward to extract locations where we have roads in OSM, i.e. `if (feature.properties.highway)`. Once you find a road in a tile, you fetch that z/x/y tile from the mapbox-satellite API to get a labeled image for roads. After a couple of minutes running [this script](https://github.com/defvol/unmapped/blob/master/lib/has-highway.js) I collected a thousand z16 images for the first class.
 
-![osmap](https://gist.githubusercontent.com/rodowi/f21c5594f5eae971fbfc3a27263aa261/raw/bbc84d15dfb609975c8db1b0268eb83cb2c59e61/osmap.jpg)
-![satmap](https://gist.githubusercontent.com/rodowi/f21c5594f5eae971fbfc3a27263aa261/raw/bbc84d15dfb609975c8db1b0268eb83cb2c59e61/satmap.jpg)
+![osmap](https://gist.githubusercontent.com/defvol/f21c5594f5eae971fbfc3a27263aa261/raw/bbc84d15dfb609975c8db1b0268eb83cb2c59e61/osmap.jpg)
+![satmap](https://gist.githubusercontent.com/defvol/f21c5594f5eae971fbfc3a27263aa261/raw/bbc84d15dfb609975c8db1b0268eb83cb2c59e61/satmap.jpg)
 
 For the second class (where we don't have roads), the process is a bit more tricky. One does not simply go and fetch images where there are no roads in OSM, because there's a chance you'll find false negatives and train your neural net on bad examples.
 
@@ -83,7 +84,7 @@ _Hacker trivia: if you try to classify a rural road with the original inception 
 
 Training...
 
-![Training](https://raw.githubusercontent.com/rodowi/mapscan/gifs/screenshots/training.gif)
+![Training](https://raw.githubusercontent.com/defvol/mapscan/gifs/screenshots/training.gif)
 
 ```sh
 python tensorflow/examples/image_retraining/retrain.py --bottleneck_dir=/tf_files/bottlenecks --how_many_training_steps 500 --model_dir=/tf_files/inception --output_graph=/tf_files/retrained_graph.pb --output_labels=/tf_files/retrained_labels.txt --image_dir /tf_files/satellite
@@ -111,21 +112,21 @@ _89% chance there's a road in that image, this is not a handkerchief_
 
 Surprisingly it worked really well. Considering the fact that this neural net was originally trained to identify over 200 breeds of dogs and cats, it can be repurposed to classify satellite images.
 
-You can see more [results here](https://github.com/rodowi/unmapped/wiki/Results).
+You can see more [results here](https://github.com/defvol/unmapped/wiki/Results).
 
-After running a couple of validation tests, I decided to start hacking on [a proxy server](https://github.com/rodowi/unmapped/blob/master/lib/server.js) to hook a web interface to the docker containers running the tensorflow classifier. Finally some weekends ago I finished a point-and-click tool to massively scan z16 tiles one z12 at a time. Cool!
+After running a couple of validation tests, I decided to start hacking on [a proxy server](https://github.com/defvol/unmapped/blob/master/lib/server.js) to hook a web interface to the docker containers running the tensorflow classifier. Finally some weekends ago I finished a point-and-click tool to massively scan z16 tiles one z12 at a time. Cool!
 
 Tiles in blue have 80% chance of containing a road:
 
-![topview](https://raw.githubusercontent.com/rodowi/mapscan/gifs/screenshots/topview.gif)
+![topview](https://raw.githubusercontent.com/defvol/mapscan/gifs/screenshots/topview.gif)
 
-![puerto](https://raw.githubusercontent.com/rodowi/mapscan/gifs/screenshots/puerto.gif)
+![puerto](https://raw.githubusercontent.com/defvol/mapscan/gifs/screenshots/puerto.gif)
 
 _this gif is fat, click to see this in action_
 
 You can find more about the experiment in the following repos:
-- https://github.com/rodowi/unmapped
-- https://github.com/rodowi/mapscan
+- https://github.com/defvol/unmapped
+- https://github.com/defvol/mapscan
 
 ## Conclusions
 
